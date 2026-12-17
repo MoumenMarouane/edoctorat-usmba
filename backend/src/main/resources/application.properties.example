@@ -1,0 +1,12 @@
+spring.application.name=edoctora
+spring.datasource.url=${DB_URL}
+spring.datasource.username=${DB_USERNAME}
+spring.datasource.password=${DB_PASSWORD}
+spring.jpa.hibernate.ddl-auto=validate
+spring.jpa.show-sql=false
+app.jwt.secret=${JWT_SECRET}
+app.jwt.access-minutes=${JWT_ACCESS_MINUTES}
+app.jwt.refresh-days=${JWT_REFRESH_DAYS}
+app.google.client-id=${GOOGLE_CLIENT_ID}
+app.google.jwk-set-uri=https://www.googleapis.com/oauth2/v3/certs
+app.password.iterations=${PASSWORD_ITERATIONS}
